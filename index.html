@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energyai Berlin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Animation -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">Energyai Berlin</div>
+    <nav class="nav">
+      <a href="#research">Research</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#company">Company</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <canvas id="hero-bg"></canvas>
+    <div class="hero-content">
+      <h1>AI Agents for Energy</h1>
+      <p class="subline">
+        We train Small Language Models (SLMs) to build AI agents 
+        outperforming LLMs on specialized tasks.
+      </p>
+
+      <!-- Live Preview Demo Box -->
+      <div class="demo-box">
+        <div class="message user">
+          <span class="label">User:</span> Optimize grid load for Cairo.
+        </div>
+        <div class="message agent">
+          <span class="label">Agent:</span>
+          <span id="agent-text"></span>
+          <span class="cursor">|</span>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+<section class="core-product">
+  <div class="product-wrapper">
+    <div class="product-text">
+      <h3>Core Product</h3>
+      <h2>GridConnect</h2>
+      <h4>Autonomous Energy Optimization Agent</h4>
+      <p>
+        GridConnect uses specialized SLMs to optimize energy networks in real-time. 
+        It improves grid stability, reduces energy waste, and enables predictive 
+        demand management — without the overhead of LLMs.
+      </p>
+      <a href="#" class="cta">View all products</a>
+    </div>
+    
+    <div class="product-demo">
+      <video autoplay muted loop playsinline>
+        <source src="gridconnect-demo.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+    </div>
+  </div>
+</section>
+
+
+
+
+  <!-- Research Section -->
+<section class="research">
+  <div class="research-visual"></div>
+  <div class="research-content">
+    <h3>Research</h3>
+    <h2>Specialized AI for Energy Systems</h2>
+    <p>
+      Our research explores Small Language Models (SLMs) in energy networks,
+      automotive, and e-mobility. We design AI agents that are efficient,
+      explainable, and specialized to outperform generic LLMs.
+    </p>
+    <a href="#" class="research-btn">Explore Research</a>
+  </div>
+</section>
+
+
+<!-- Solution Section -->
+ <section class="solutions">
+  <div class="solutions-header">
+    <h3>Solutions</h3>
+    <h2>Practical AI Tools for the Energy Sector</h2>
+  </div>
+
+  <div class="solutions-grid">
+    <!-- Card 1 -->
+    <div class="solution-card">
+      <h4>GridConnect <span class="tag live">Live</span></h4>
+      <p>Optimize and monitor energy networks in real-time with our specialized AI agent.</p>
+      <a href="#" class="solution-link">Login →</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="solution-card">
+      <h4>QualityGate <span class="tag soon">Coming Soon</span></h4>
+      <p>Ensure compliance and safety with predictive quality checks powered by SLMs.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="solution-card">
+      <h4>Platform</h4>
+      <p>Finetune, build agents, run evals, and deploy — all in one seamless platform.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Company Section -->
+<section class="company">
+  <div class="company-header">
+    <h3>About Us</h3>
+    <h2>EnergyAI Berlin</h2>
+    <p class="mission">
+      EnergyAI is rooted in applied research, building sovereign AI solutions for global energy challenges.
+    </p>
+  </div>
+
+  <div class="map-section">
+    <div class="map-controls">
+      <button onclick="showLocation('berlin')">Berlin</button>
+      <button onclick="showLocation('egypt')">Egypt</button>
+    </div>
+    <div class="map-container">
+      <img id="map-image" src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution_gray.png" alt="World Map">
+      <div id="marker" class="map-marker"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-left">
+      <h3>EnergyAI Berlin</h3>
+      <p>Building specialized AI agents for the future of energy.</p>
+    </div>
+
+    <div class="footer-nav">
+      <a href="#research">Research</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#company">Company</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 EnergyAI. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
